@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Convert temperatures between Celsius, Fahrenheit and Kelvin.">
+  <title>Temperature Converter</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="page">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Degree home"><span class="brand-mark">°</span><span>degree<span class="brand-dot">.</span></span></a>
+      <span class="top-note">A handy temperature tool</span>
+    </header>
+
+    <section class="converter-card" aria-labelledby="page-title">
+      <div class="intro">
+        <span class="eyebrow">QUICK CONVERSION</span>
+        <h1 id="page-title">Temperature<br><span>Converter</span></h1>
+        <p>Switch between Celsius, Fahrenheit and Kelvin in just a moment.</p>
+      </div>
+
+      <form id="converter-form" novalidate>
+        <div class="field-row">
+          <label class="field">
+            <span class="field-label">Temperature value</span>
+            <input id="temperature" name="temperature" type="text" inputmode="decimal"
+              autocomplete="off" placeholder="e.g. 25" aria-describedby="input-message"
+              aria-invalid="false">
+          </label>
+          <label class="field unit-field">
+            <span class="field-label">From</span>
+            <select id="unit" name="unit">
+              <option value="C">Celsius (°C)</option>
+              <option value="F">Fahrenheit (°F)</option>
+              <option value="K">Kelvin (K)</option>
+            </select>
+          </label>
+        </div>
+
+        <p id="input-message" class="message" role="alert" aria-live="polite"></p>
+        <button class="convert-button" type="submit">Convert temperature <span aria-hidden="true">→</span></button>
+      </form>
+
+      <section class="results" aria-labelledby="results-title" aria-live="polite">
+        <div class="results-heading">
+          <div><span class="eyebrow">YOUR RESULTS</span><h2 id="results-title">Converted values</h2></div>
+          <span class="result-symbol" aria-hidden="true">↗</span>
+        </div>
+        <div class="result-grid">
+          <article class="result-tile"><span class="result-unit">CELSIUS</span><strong id="celsius-result">—</strong><span class="unit-symbol">°C</span></article>
+          <article class="result-tile"><span class="result-unit">FAHRENHEIT</span><strong id="fahrenheit-result">—</strong><span class="unit-symbol">°F</span></article>
+          <article class="result-tile"><span class="result-unit">KELVIN</span><strong id="kelvin-result">—</strong><span class="unit-symbol">K</span></article>
+        </div>
+        <p class="result-hint" id="result-hint">Your converted temperatures will appear here.</p>
+      </section>
+
+      <footer class="card-footer"><span>Three scales. One simple tool.</span><span>°C &nbsp; °F &nbsp; K</span></footer>
+    </section>
+    <p class="page-credit">Built with HTML, CSS and JavaScript by prem</p>
+  </main>
+</body>
+</html>
